@@ -1,4 +1,4 @@
-# DailyCheck – Student Attendance System
+# Student Attendance System
 
 Full Stack Student Attendance System built using:
 
